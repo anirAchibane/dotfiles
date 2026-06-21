@@ -1,0 +1,105 @@
+{
+    "layer": "bottom",
+    "position": "top",
+    "height": 30,
+    "margin": 5,
+    "width": 1000,
+
+    "output": [
+        "eDP-1", 
+        "HDMI-A-1"
+    ],
+
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "network",
+        "pulseaudio",
+	"backlight",
+        "battery",
+	"custom/power"
+    ],
+
+    "hyprland/workspaces": {
+    	"format": "{icon}",
+    	"on-click": "activate",
+    	"format-icons": {
+        	"active": "\uf111",
+        	"default": "\uf4aa",
+    	},
+    },
+
+    "clock": {
+        "interval": 60,
+        "tooltip": true,
+        "format": "{:%H:%M}",
+        "tooltip-format": "{:%Y-%m-%d}"
+    },
+
+    "network": {
+        "interval": 5,
+        "format": "{ifname}",
+        "format-wifi": " ",
+        "format-ethernet": " ",
+        "format-disconnected": " ",
+        "tooltip-format-ethernet": "ethernet",
+        "tooltip-format-wifi": "{essid}",
+        "tooltip-format-disconnected": "Disconnected"
+    },
+
+    "pulseaudio": {
+        "format": "{icon}",
+        "format-muted": "",
+        "format-icons": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        "tooltip-format": "{volume}%",
+        "scroll-step": 0.5
+    },
+	
+    "backlight": {
+        "format": "{icon}",
+        "format-icons": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        "tooltip-format": "{percent}%"
+    },
+
+    "battery": {
+        "bat": "BAT0",
+        "interval": 60,
+        "format": "{icon}",
+	"tooltip-format": "{capacity}%",
+        "format-icons": {
+            "default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+            "charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
+        }
+    },
+    "custom/power": {
+    	"format": "⏻",
+    	"on-click": "wlogout",
+	"tooltip": false
+    },
+
+    "fixed-center": true,
+    "reload_style_on_change": true
+}

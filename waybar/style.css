@@ -1,0 +1,89 @@
+@define-color granite #D1CDC2;
+@define-color dead_granite shade(@granite, 0.6);
+@define-color cloud #E8E9E4;
+@define-color forest #1A2421;
+
+* {
+    font-family: "RecMonoLinearNerdFont";
+    font-weight: 500;
+    padding: 0;
+}
+
+window#waybar {
+    background-color: rgba(26, 36, 33, 0.8);
+    color: @granite;
+    border-bottom-left-radius: 30px;
+    border-top-left-radius: 30px;
+    border-top-right-radius:30px;
+    border-bottom-right-radius: 30px;
+}
+
+tooltip {
+    background: rgba(26,36,33,0.75);
+    color: @granite;
+    border: none;
+    border-radius: 12px;
+}
+
+tooltip label {
+    color: @granite;
+    padding: 5px;
+    font-weight: bold;
+}
+
+
+/* ===== Workspaces ===== */
+
+#workspaces {
+    margin-left: 10px;
+}
+
+#workspaces button {
+    padding-left: 7px;
+    border-radius: 0;
+    color: @dead_granite
+}
+
+#workspaces button:hover{
+    background: transparent;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    text-shadow: none;
+
+}
+#workspaces button.active {
+    color: @granite;
+}
+
+
+/* ===== Network ===== */
+#network {
+    margin: 0 18px;
+}
+
+/* ===== Volume ===== */
+#pulseaudio {
+    margin: 0 30px;
+}
+
+/* ===== Backlight ===== */
+#backlight {
+    margin: 0 18px;
+}
+
+#clock{
+    font-size: 16px;
+    font-weight: bold; 
+    color: @granite
+}
+/* ===== Battery ===== */
+#battery{
+	margin: 0 18px;
+        font-size: 14px;
+}
+
+/* ===== Power ===== */
+#custom-power{
+	margin: 0 18px;
+}
